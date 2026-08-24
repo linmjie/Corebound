@@ -6,6 +6,7 @@
 !resourcepacks/
 !resourcepacks/**
 mods/*.jar
+resourcepacks/*.zip
 
 # kubejs
 !kubejs/
