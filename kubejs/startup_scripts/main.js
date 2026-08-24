@@ -27,7 +27,8 @@ global.getArmorAndTools = (namespace, material) => {
 }
 
 global.deletedItems = [
-    'tfmg:casting_basin'
+    'tfmg:casting_basin',
+    'tfmg:unprocessed_heavy_plate'
 ];
 
 Array.prototype.push.apply(global.deletedItems, global.getTools('tfmg', 'aluminum'));

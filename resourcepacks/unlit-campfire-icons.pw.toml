@@ -1,0 +1,13 @@
+name = "Unlit Campfire Icons"
+filename = "UnlitCampfireIcons_1.21.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "57f5e8439902509f34ea016992f7b327dbc75cc2"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5579885
+project-id = 422984

@@ -23,6 +23,7 @@ ServerEvents.recipes(event => {
         'minecraft:stone_pickaxe',
         'minecraft:stone_axe',
         'minecraft:stone_hoe',
+        'tfmg:sequenced_assembly/heavy_plate'
     ];
 
     removedRecipeInputs.forEach(removedId => {

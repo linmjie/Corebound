@@ -3,6 +3,8 @@
 !README.md
 !mods/
 !mods/**
+!resourcepacks/
+!resourcepacks/**
 mods/*.jar
 
 # kubejs
