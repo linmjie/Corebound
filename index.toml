@@ -1166,7 +1166,11 @@ hash = "c1cbf3b00c740ffe4ed4a6a71e2a75ab67a986086cd71a6e74fec796a0a22eea"
 
 [[files]]
 file = "command_history.txt"
-hash = "ff01ee680ded78380181e99e59cea3607380ae06283af790d76e4d88161ba6a1"
+hash = "ff23764c7ff83f0128641cf2094597a7e373ce31e8fb23e5875fc7e2e683c35a"
+
+[[files]]
+file = "config/MouseTweaks.cfg"
+hash = "4069ce1a439d8c37453c1b1e9f2037e0942674c7e48723a39b37eab245792ad4"
 
 [[files]]
 file = "config/appleskin-client.toml"
@@ -1249,6 +1253,14 @@ file = "config/fzzy_config/keybinds.toml"
 hash = "26ac5810c9b5dc5c1968827357f0a58c58ac2b6f7b082630960228e16585062f"
 
 [[files]]
+file = "config/iris-excluded.json"
+hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
+
+[[files]]
+file = "config/iris.properties"
+hash = "baaac176fc67940b5ab170e9126db1fcecd79ece241370db3a03dd3f35ebd206"
+
+[[files]]
 file = "config/jei-server.toml"
 hash = "57d741871716e29b3a318b625e740d590598f001c362b6a4a95e3ee628c5cbc3"
 
@@ -1297,6 +1309,18 @@ file = "config/shyomusic-common.toml"
 hash = "d640c77b9cbb56c6ca4bd3bf4194ad5fa6dd3572cd22934e29c547d9d8942632"
 
 [[files]]
+file = "config/sodium-fingerprint.json"
+hash = "1dc8a22384cf6030e5d8bf7f43246ef37e823d9ce96bbb788c632be08fb4f035"
+
+[[files]]
+file = "config/sodium-mixins.properties"
+hash = "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01"
+
+[[files]]
+file = "config/sodium-options.json"
+hash = "44478bef0973f1aa587c0493568a5cbc5426233b611f14bd2be489b5b862fa7f"
+
+[[files]]
 file = "config/tfmg-common-1.toml.bak"
 hash = "59aa4c66b0533991c42f4e1305ed7ab3f54621679be86bd8f7362b91a8517d46"
 
@@ -1315,6 +1339,14 @@ hash = "306e962472f9860e1f285cac5eec83acd3eaeb4bea7c72ba96abca59a1cdedcb"
 [[files]]
 file = "config/unlitcampfire-server.toml"
 hash = "1373182f98aa50146fa708485a21e56194a84b4666d3bc1d8769db24e37bb9d0"
+
+[[files]]
+file = "config/usefulspyglass-client.toml"
+hash = "049d844ce3077de6754e3096a0dd8793003ad59691d0dca9b971526cfa250278"
+
+[[files]]
+file = "config/usefulspyglass-common.toml"
+hash = "159406be0151e15909b6d0b3b8a59cc13b25465b8001e6fba920f5d1f843b667"
 
 [[files]]
 file = "crash-reports/crash-2026-01-03_14.48.11-fml.txt"
@@ -1351,6 +1383,14 @@ hash = "481a897846cf6a43c5aa9a5e5bdb34e5c87c255dd0251533e7ed47d64cd3f5a2"
 [[files]]
 file = "crash-reports/crash-2026-08-23_11.22.31-fml.txt"
 hash = "25309954a40cd9f2509e899ef44a1bbfee5cbd66f5b38839c5b5f0f9750b4bf3"
+
+[[files]]
+file = "crash-reports/crash-2026-08-28_23.56.22-client.txt"
+hash = "e38ca10ece9e09a375824486710058f1513f27e1386dab3c95263144dd1be596"
+
+[[files]]
+file = "crash-reports/crash-2026-08-28_23.57.02-client.txt"
+hash = "6769d3de346bca01f3733def539b3739aff6444f78d1b91fa026deff19a55a9d"
 
 [[files]]
 file = "debug/disconnect-2026-08-14_10.12.32-client.txt"
@@ -1390,7 +1430,7 @@ hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
 file = "emi.json"
-hash = "2e156dad9de39b407e3652623292e2b620ae2794a7b349a2e23885c540eb26b9"
+hash = "4c751a90a0c6d923ba4e0056147101ac478e8395ac0aaeddede96089dacf2692"
 
 [[files]]
 file = "icon.png"
@@ -1721,68 +1761,64 @@ file = "logs/2026-08-24-4.log.gz"
 hash = "a6a4fcea11f7410865370777c9b03e6cd856ee546d1f4d8419b01e037b34603e"
 
 [[files]]
+file = "logs/2026-08-24-5.log.gz"
+hash = "355f64a55b4ed22835c7826353399c375edc81e297c6931673c67d3f3ff2df2f"
+
+[[files]]
+file = "logs/2026-08-24-6.log.gz"
+hash = "144b363f884396f427c17b19722e32694a02de022c07b693cac84efeb7d6d05e"
+
+[[files]]
+file = "logs/2026-08-28-1.log.gz"
+hash = "27cc1b04619e20fee3d5712068f61e77364fac015fc15eda444d14113f19e2e7"
+
+[[files]]
+file = "logs/2026-08-28-2.log.gz"
+hash = "e2af2c90c795d45c7b01d0a8823bec4e6d1c1aa14de84e03bb465952e79306ba"
+
+[[files]]
+file = "logs/2026-08-28-3.log.gz"
+hash = "fc946725d38fc0e842556b296ca3c0a6948879de320a36af41684b4204db3cc4"
+
+[[files]]
 file = "logs/debug-1.log.gz"
-hash = "23b657d00d504e81a0baa9cdf336aeab49f3b12e7a4186e5447c5885b04ae5f7"
+hash = "70cddddff386c2ad953bf304b0df716fa53a9d0c832540db460dcd48f1f23957"
 
 [[files]]
 file = "logs/debug-2.log.gz"
-hash = "6d85418bc78e1cb6e18eb8f87fa356d0e2cf37c1e7825e0b2f37af5d4e30bc71"
+hash = "1e739527580dccbb05f20279ee76cb5a629795f1e568fdf78557001cf2bc0b6f"
 
 [[files]]
 file = "logs/debug-3.log.gz"
-hash = "9061f1136e5b0c74d90e04509df375b36aadc29b15d411852b03297e6c154901"
+hash = "d7229ccfad3e9f1699b440266d76bc7682d4e559e7cec66f8156a0dbd58fac0f"
 
 [[files]]
 file = "logs/debug-4.log.gz"
-hash = "d20958880d1264269876c43c82e4252526ba4c603f02d7dfd841b33218d7c413"
+hash = "35f100fc46466383453ab467ec314ecec2a74ef9a5886c85faa886ffd8d39b72"
 
 [[files]]
 file = "logs/debug-5.log.gz"
-hash = "e3b8cebe553e4b87f6450311e070fbaa2e0ef0b3c7b49eca33b340857f47dcec"
+hash = "f6e67d9083efe6e34e69b89194f762660f80a50561e2393d969fbd2d1d42956f"
 
 [[files]]
 file = "logs/debug.log"
-hash = "412a1c226000ee8e33ebd6578e7a90b77596c8461ebde3da461a708647b0769d"
+hash = "251b56116ab96504d73b717b7138d8df2c4c03ac258b4662c6f73461c38cebc1"
 
 [[files]]
 file = "logs/kubejs/client.log"
-hash = "12137add531553ac2c74005ef3527c7b630f358c8151aa3fe7e9c1ff0d27b52f"
+hash = "d1123c47d98545a931f278fe1f1026f5d1eb64148e8cededaadd58df21d534a0"
 
 [[files]]
 file = "logs/kubejs/server.log"
-hash = "af7ecd08bf6a232e46d82fb29c1ac3133103e42f6b9480172f35a0326c112170"
+hash = "466c55443ecc4d520290778ac5be388af882eeb27f819dc981b4d36cb2ff8722"
 
 [[files]]
 file = "logs/kubejs/startup.log"
-hash = "48f6165aabfbd14f29fc3859d36032565634c991ac5a6c9d2a8b31d42bddf116"
+hash = "9b7933d19dbb7a754b50528a74e95bf0c1a77d3acc1785b58def90e765169cc8"
 
 [[files]]
 file = "logs/latest.log"
-hash = "9d19b832a438b0a67bf656284142866c6984ef2e8c381eb47ac76cdd296f2c66"
-
-[[files]]
-file = "logs/telemetry/20260819-1.json.gz"
-hash = "ac73670af3abed54ac6fb4695131f4099be9fbe39d6076c5d0264a6bbdae9d83"
-
-[[files]]
-file = "logs/telemetry/20260819-2.json.gz"
-hash = "ac73670af3abed54ac6fb4695131f4099be9fbe39d6076c5d0264a6bbdae9d83"
-
-[[files]]
-file = "logs/telemetry/20260819-3.json.gz"
-hash = "ac73670af3abed54ac6fb4695131f4099be9fbe39d6076c5d0264a6bbdae9d83"
-
-[[files]]
-file = "logs/telemetry/20260819-4.json.gz"
-hash = "ac73670af3abed54ac6fb4695131f4099be9fbe39d6076c5d0264a6bbdae9d83"
-
-[[files]]
-file = "logs/telemetry/20260819-5.json.gz"
-hash = "ac73670af3abed54ac6fb4695131f4099be9fbe39d6076c5d0264a6bbdae9d83"
-
-[[files]]
-file = "logs/telemetry/20260819-6.json.gz"
-hash = "0985afea033598d7f4f406cb7442fb9b93474f8f6c0f8f7d61e5814906a57edc"
+hash = "720988abb206f782607bec8b252f99939a5a3e101c2f99f0d12f7d104b04cf1b"
 
 [[files]]
 file = "logs/telemetry/20260823-1.json.gz"
@@ -1813,8 +1849,32 @@ file = "logs/telemetry/20260824-4.json.gz"
 hash = "a182d0a981c5f97ccae74b867f90012e09575fb1e18c76885fe68659876d475e"
 
 [[files]]
-file = "logs/telemetry/20260824-5.json"
-hash = "b3ec27f841e8628b414ecf4e41df7f788f2caad8e230c0640396e99684185a68"
+file = "logs/telemetry/20260824-5.json.gz"
+hash = "005db8579c34d5337212f9e9024b1f21c2b73aec77e211868ca64efaf9b0c94f"
+
+[[files]]
+file = "logs/telemetry/20260824-6.json.gz"
+hash = "ab09f57860983c78305a9c426ebb6deb5b9cce70912c1456283fbd73a3cdba7e"
+
+[[files]]
+file = "logs/telemetry/20260828-1.json.gz"
+hash = "bc3dbdf38344e776a94053b859705a4bf074688f5e80c0122bb44e8f43f68fb2"
+
+[[files]]
+file = "logs/telemetry/20260828-2.json.gz"
+hash = "ac73670af3abed54ac6fb4695131f4099be9fbe39d6076c5d0264a6bbdae9d83"
+
+[[files]]
+file = "logs/telemetry/20260828-3.json.gz"
+hash = "ac73670af3abed54ac6fb4695131f4099be9fbe39d6076c5d0264a6bbdae9d83"
+
+[[files]]
+file = "logs/telemetry/20260828-4.json"
+hash = "26808d955d9d9b4d555c77ab12e97433a1a6cc8a5c00a29e0afc346ee2ad1d3f"
+
+[[files]]
+file = "mods/MouseTweaks-neoforge-mc1.21-2.26.1.jar"
+hash = "68e6f4201c5de97b77929a7215c9552495696ca6a3bf3ae4eacc34e135f6cc8b"
 
 [[files]]
 file = "mods/appleskin-neoforge-mc1.21-3.0.9.jar"
@@ -1846,15 +1906,6 @@ metafile = true
 [[files]]
 file = "mods/create.pw.toml"
 hash = "4b0ca63279620ec9ba4c63820a9d4f9ceea9b717227137ea19e5c420c820f858"
-metafile = true
-
-[[files]]
-file = "mods/embeddium-1.0.15+mc1.21.1.jar"
-hash = "3aac4c4c6e82d78d8dda4c611d68c672d1061b42bb6954331e3c2e7f14c451e1"
-
-[[files]]
-file = "mods/embeddium.pw.toml"
-hash = "732230fce4618b7b3f399e48a9fa632731ebbf4226e39cbcdac06586be15dd5f"
 metafile = true
 
 [[files]]
@@ -1926,6 +1977,11 @@ hash = "018fd970193f808f8c28f873d8b8c69ac9ba134712c7db27fc8d639cb226c9a6"
 metafile = true
 
 [[files]]
+file = "mods/mouse-tweaks.pw.toml"
+hash = "2bdee19bd39b4bd411d7c858a7978ca9d2bdda41c1cf15920ea6be0014663f79"
+metafile = true
+
+[[files]]
 file = "mods/rhino-2101.2.8-build.91.jar"
 hash = "1d53d962aa4dac54bcbb4f998c1845980cf194318f1d6b1580ea6ac15cce5ef3"
 
@@ -1944,6 +2000,20 @@ file = "mods/shyomusic-1.0.jar"
 hash = "a7cb068614cef985620f6a7d32637288b35b92060702c37c72733d661f918a94"
 
 [[files]]
+file = "mods/sodium-neoforge-0.8.13+mc1.21.1.jar"
+hash = "575d187b15328d7bddd8a9b1bee64333c22c14735f5780ec49eac0cd5503c08d"
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "617ec6e9893d59905035a510fe336addd46a97b6fd28fad88b70713ebf8e69e3"
+metafile = true
+
+[[files]]
+file = "mods/spyglass-improvements.pw.toml"
+hash = "1c8e47bd37ddadc49a12ba32c07e1e9cbd80f2edcbd2f54507316026e87a2c92"
+metafile = true
+
+[[files]]
 file = "mods/tfmg-1.2.2.jar"
 hash = "31829296de219302dd5678e310b22767a455cf582fcc40e48c0b7c6c2b426bdd"
 
@@ -1952,8 +2022,17 @@ file = "mods/tfmgjs-1.21.1-1.0.2.jar"
 hash = "ea82865364c87425dce39d54b33527caa1b17685e5de25659797264ff98d18d6"
 
 [[files]]
+file = "mods/useful-spyglass.pw.toml"
+hash = "c3bf81399d67b105d0cffa6e0bfe8ddf6470de5076ca5c938c1dd148ac3cdd1c"
+metafile = true
+
+[[files]]
+file = "mods/usefulspyglass-neoforge-1.21.1-1.0.2.jar"
+hash = "09bf63f22dfb0e9b607e6357d34bab8d574e3046733072ceb9a17861817bfb08"
+
+[[files]]
 file = "options.txt"
-hash = "4fd0b94f6d7c24aece1cc22b204305afc837499d0036214729cd87778fb6d4ba"
+hash = "43a4cfb01b58095e653c0f07a21ffb3aec1da964b9a7d3d9a64806a4634314a3"
 
 [[files]]
 file = "packwiz-installer-bootstrap.jar"
@@ -1965,15 +2044,15 @@ hash = "c9f646908d340d84773948a9a7d98bc1dae250d35e1016dc6e2b8459760b5598"
 
 [[files]]
 file = "packwiz.json"
-hash = "88f18091e1b1c24694996c0e40e7c40c65d5c00d8b085a263e2332dbfebaef23"
+hash = "f0fd118be6f80a1a447613a1ff94b19c8f755294fd8bff183de86680a3b3ca4f"
 
 [[files]]
 file = "resourcepacks/CoreboundResourcePack/assets/tfmg/lang/en_us.json"
-hash = "3273cbfeccaf03eb0c15a8e5d936ada4aeff1e0061e246adf0a191dc07f22251"
+hash = "3e45041b010e1ba3670fd254f1198abaa8a4781e9cf4162e4fd965483094e017"
 
 [[files]]
 file = "resourcepacks/CoreboundResourcePack/pack.mcmeta"
-hash = "feb93e6fe6eb69437a0fdc79cfd223a108a713305de80aef5258dd2c6fac9553"
+hash = "d222f27d55e7534e64f573498ef31a23172bb811ff9c71b74451d8fc7b66d0de"
 
 [[files]]
 file = "resourcepacks/UnlitCampfireIcons_1.21.zip"
@@ -1990,7 +2069,7 @@ hash = "95486bd4cbd73d4d98f343e42a5792ef5315214015acca508842844d73247562"
 
 [[files]]
 file = "saves/test/DIM-1/data/raids.dat"
-hash = "695fc62644ffb92b60a7d183578fb79dbfcf1153d69f762dc11b97e737c8fc14"
+hash = "1cfde9162effc6791c5129cd415e11557dca401147d48d7a1cd0496e65ec6460"
 
 [[files]]
 file = "saves/test/DIM1/data/neoforge_data_attachments.dat"
@@ -1998,11 +2077,11 @@ hash = "95486bd4cbd73d4d98f343e42a5792ef5315214015acca508842844d73247562"
 
 [[files]]
 file = "saves/test/DIM1/data/raids_end.dat"
-hash = "695fc62644ffb92b60a7d183578fb79dbfcf1153d69f762dc11b97e737c8fc14"
+hash = "1cfde9162effc6791c5129cd415e11557dca401147d48d7a1cd0496e65ec6460"
 
 [[files]]
 file = "saves/test/advancements/71c44dda-d070-48f2-bf6e-e602f782dc09.json"
-hash = "1a6bbdf8cc55249de8a877db08d43c2f3814bdc1807d97a561dbc5b2f5287f61"
+hash = "e273bd2a38f9649d0b15c779416154fa9078f874ff7c75299b9f557f49a25a54"
 
 [[files]]
 file = "saves/test/data/neoforge_data_attachments.dat"
@@ -2010,11 +2089,11 @@ hash = "95486bd4cbd73d4d98f343e42a5792ef5315214015acca508842844d73247562"
 
 [[files]]
 file = "saves/test/data/raids.dat"
-hash = "695fc62644ffb92b60a7d183578fb79dbfcf1153d69f762dc11b97e737c8fc14"
+hash = "1cfde9162effc6791c5129cd415e11557dca401147d48d7a1cd0496e65ec6460"
 
 [[files]]
 file = "saves/test/data/random_sequences.dat"
-hash = "4dde83384e291f26325b9c17e2a26a7ac597055646aa1d6c04835c74dcdaaaad"
+hash = "c3302b42ad85dea7a866d1136a00f3e5d9f52f9bab1bb10f7e881eccde642d82"
 
 [[files]]
 file = "saves/test/dimensions/corebound/dark_world/data/neoforge_data_attachments.dat"
@@ -2102,11 +2181,11 @@ hash = "ece5d5792f9055e1d8531d962a1503686b24e2ca52bdb70f90df9372c9b8ae26"
 
 [[files]]
 file = "saves/test/entities/r.-1.-1.mca"
-hash = "b792722f693277bc1a9adba4e875bd672fb9c89dc016e4477651272dcf0101e5"
+hash = "a3dace6f312c927e4d8bc654761c0d6d363db1cfe51a02192504e323871e4599"
 
 [[files]]
 file = "saves/test/entities/r.-1.0.mca"
-hash = "bffacc78e7893aed7b49ba4944a838094c4b20fbabb23216f0fe8f49da6e58ea"
+hash = "d58e28240c8710e87674695bca7d7d05d139f135e43a1e9dbbf58216b1617b2a"
 
 [[files]]
 file = "saves/test/entities/r.-1.1.mca"
@@ -2114,7 +2193,7 @@ hash = "a02805fc391ec25192a76cd887c9b32ded1ceaff6386d36661304e79bf7fc714"
 
 [[files]]
 file = "saves/test/entities/r.0.-1.mca"
-hash = "a2578f5750341829bbe481bb0102fc603a048950e40c531933afdb270fd6042b"
+hash = "bdb12d2ee7d3312f4f58124f1d690f96ab9f946a75bdf1c6cbc409cf37740597"
 
 [[files]]
 file = "saves/test/entities/r.0.-2.mca"
@@ -2122,7 +2201,7 @@ hash = "54d3ef0eaed97528246be0215e7af7044b705916d1c9fbb2f1b9460d3893037f"
 
 [[files]]
 file = "saves/test/entities/r.0.0.mca"
-hash = "631737294433217779d01578d08c3595dcc4c23676bf388feab051ab08837c72"
+hash = "98c05bfb7dcb5c98b9a3e34d098888e23f8b89505a0da277659604602cb061b1"
 
 [[files]]
 file = "saves/test/entities/r.0.1.mca"
@@ -2130,15 +2209,15 @@ hash = "6d8cf4cb3c798db7bb1a69bce46c170641e46698681cd6759ba91f451a518476"
 
 [[files]]
 file = "saves/test/entities/r.1.-1.mca"
-hash = "7dcbb10ac83350134f64ad088305484cedba97682c821825f4ab30ae6ad4bede"
+hash = "5984189759e54a7e7396bf570c379fa39ae479e902edf18a34a80e2c6ac930e6"
 
 [[files]]
 file = "saves/test/entities/r.1.-2.mca"
-hash = "6ff697dbba8c30636d8c12316cb4eb7388be9b309043bb3b58de06768d70a1e9"
+hash = "90663a1e7cc5ee6fd8d3e274f4c2c253afc55909961516043158606274b06358"
 
 [[files]]
 file = "saves/test/entities/r.1.0.mca"
-hash = "0daa981bab48c7fcb03985daee79cbeba9b7c6942014693090fcc09803a17dca"
+hash = "dc37df58a468bfa27a534c40857528b773b090eb1e0bdde2eaf9b33bd90e83dd"
 
 [[files]]
 file = "saves/test/entities/r.1.1.mca"
@@ -2146,15 +2225,15 @@ hash = "eb7e2cbe82f3407e86f458dd5a15c1c2083c3fe36c87a211944e6d5ebdab7dd7"
 
 [[files]]
 file = "saves/test/entities/r.2.-1.mca"
-hash = "2ea10c3cec61c2191b3c8046cb8d3dd3803048a4d01253f6dcfeb524c4b410d2"
+hash = "fbe0fb826e9305c59290c6047a99bf34c4b55998d94efc08bb3500bfd50328c7"
 
 [[files]]
 file = "saves/test/entities/r.2.-2.mca"
-hash = "0075e2b406cda92a8cdf2543bf54a5986fa51a4ac71eff235a1d3b5d459c2623"
+hash = "31da812075efe160fb57ef7e2b800fab7f43c278bc1c20832fb694c8e1831587"
 
 [[files]]
 file = "saves/test/entities/r.2.0.mca"
-hash = "4368d31ecef5281ac091506b14258bd90f202c7cedaca01250b606b3268533d3"
+hash = "933210b11ebda264be01498b42813655b10d25619925ea20c21f0bed81ca7400"
 
 [[files]]
 file = "saves/test/icon.png"
@@ -2166,19 +2245,19 @@ hash = "0c5f40fb642781709ce4bd9b2443628b345a2abc34cff20dea6564ca014875f9"
 
 [[files]]
 file = "saves/test/level.dat"
-hash = "1e533c082bb4cb6dfdb954a165445e238f792933598e773ec991ba748fbcb806"
+hash = "619cd29a3171a176c7ab7b6183fe734a8edf11996b3e60ea594ac3919ee5f245"
 
 [[files]]
 file = "saves/test/level.dat_old"
-hash = "c188d197b197dcc0bb293f14a77534e10311ee0fb254181c39634502b71888f4"
+hash = "34598820c8ff8a31b23349789fe6a82e75ba361bd01c2f1e4f1306775273ca68"
 
 [[files]]
 file = "saves/test/playerdata/71c44dda-d070-48f2-bf6e-e602f782dc09.dat"
-hash = "adacc40f0191beafa30b06891a60f6bc80caac03ec7d0117d5e098c8228867e1"
+hash = "095f1c11317979d8eaf40403fbc45afdf6bfc274759ccf73decbc6ede3ab4eed"
 
 [[files]]
 file = "saves/test/playerdata/71c44dda-d070-48f2-bf6e-e602f782dc09.dat_old"
-hash = "b04f193c30d832b7a093770d11b48760b847c15b80ed65ba58d554f0fc0812f4"
+hash = "75f99641974fe5d21e62b1c8edd27710c4d8e12dc645deb10f2a0fd98546c21c"
 
 [[files]]
 file = "saves/test/poi/r.-1.-1.mca"
@@ -2186,7 +2265,7 @@ hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
 file = "saves/test/poi/r.-1.0.mca"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+hash = "584f11474f011f9529d3d57fe2dd5fa7c2682047b97704db4ac19fa04181fca7"
 
 [[files]]
 file = "saves/test/poi/r.-1.1.mca"
@@ -2234,7 +2313,7 @@ hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
 file = "saves/test/poi/r.2.-1.mca"
-hash = "c30f28c4adba0c17b72963e818f3e03b075d93619832349a0c25ec3d4cd6cce4"
+hash = "b9e3a25689eb6610137029bd845223a67099279324583399ebdf10d18992b0db"
 
 [[files]]
 file = "saves/test/poi/r.2.-2.mca"
@@ -2250,7 +2329,7 @@ hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
 file = "saves/test/region/r.-1.-1.mca"
-hash = "bf590adbb00eb1eeb2e5d7f4a41f76572da222e6f47943506eee78627aa259d0"
+hash = "da1a506c11c33af19e99f0678d6843960abd043d3cd7fd5959516f03760cdb58"
 
 [[files]]
 file = "saves/test/region/r.-1.-2.mca"
@@ -2258,15 +2337,15 @@ hash = "db0fbe8a88eed9ff494e691ccb45dacd821843e88a1d9513ce067c76a42ce69e"
 
 [[files]]
 file = "saves/test/region/r.-1.0.mca"
-hash = "6a7dd05b481a3e8c80b4837161fa6d4847bd0ee8f6fcce6731d59f5302ba2a95"
+hash = "a0205e9fe34c810429ead459afc9a1456589fbd0aae648b6de19669730a7f911"
 
 [[files]]
 file = "saves/test/region/r.-1.1.mca"
-hash = "1bd271b8ddcc10436fb35bfeee303c1d96c31eb06e52905b9113e001f96a8a6c"
+hash = "69b7c7a11f7f2574e1e80c2dbd85282cf1c053969293c5d9da6f37ac3b95212c"
 
 [[files]]
 file = "saves/test/region/r.0.-1.mca"
-hash = "dd7196dd1863057ed41dd299ff55139657c0b2ed27396759ed7640205559d4f2"
+hash = "84637fd3d24339dd65f1706744244fcdb1170e68da73874615c6483d3c8e5a5a"
 
 [[files]]
 file = "saves/test/region/r.0.-2.mca"
@@ -2278,19 +2357,19 @@ hash = "9e2c12cc5b8c71778502b3b2d1f480c95c6a865ae148c79c0706d887ac5ce90c"
 
 [[files]]
 file = "saves/test/region/r.0.0.mca"
-hash = "784f333a3aa172bd4567e2dce60553a26bdfbfd274e45d20a7742729cb42fca2"
+hash = "b315020e5e7b73b83bfc262281aaa7e992fee5130f16890b6bcfca095cc792df"
 
 [[files]]
 file = "saves/test/region/r.0.1.mca"
-hash = "c96a353a7fd5f6a372bacb3546deda0b0d85911b079cee695cb9fd174eea514a"
+hash = "76f3b0814d38052120462593590f3571a2d9297e933ac17d39961b1baab1045e"
 
 [[files]]
 file = "saves/test/region/r.1.-1.mca"
-hash = "a4f393b813051cb6b836cae68a2c15e318e3171c1457da1d1385d57ae2570b88"
+hash = "770ad57a4007b3d36b4ae5f61af2fcf82c3741662204be0bcd7c647df58b50f2"
 
 [[files]]
 file = "saves/test/region/r.1.-2.mca"
-hash = "7af3af5f89784dd4afae0c265bc94c925e6146eee09541f543d7ddc4a9c871b2"
+hash = "4f5aceb4d8dc4ca2e5a9e9a6bc0fab49c986ac4863ff0b1d840bf4b0d7f65894"
 
 [[files]]
 file = "saves/test/region/r.1.-3.mca"
@@ -2298,7 +2377,7 @@ hash = "a0396b0a70b72e6c20286aae0253f62adec976d362d4ad316fe8d040ab7ea399"
 
 [[files]]
 file = "saves/test/region/r.1.0.mca"
-hash = "29e5a61a76a550c5d55525692f4db13d04ae98bf5bdb85d0064dbf4c7f366474"
+hash = "7de30241658c4880b3e601e454372bb1d00a5ca0eb1e4d492e499d1ef22d8b19"
 
 [[files]]
 file = "saves/test/region/r.1.1.mca"
@@ -2306,11 +2385,11 @@ hash = "542fd574216199c7d112c5abf29f60826d4fc9d9ad5e5d2c692c33b2f67eb06d"
 
 [[files]]
 file = "saves/test/region/r.2.-1.mca"
-hash = "fbe2aa589352086992fcb372dcc33a437bb038c382d5471032fdd7ba0e43dcc3"
+hash = "09ee875801883c4d07b44cec7a5959d12bd85dddce2ee5e16bce7c6cf2f51748"
 
 [[files]]
 file = "saves/test/region/r.2.-2.mca"
-hash = "154b0914e6841f630eff8cab8961936088747973af381d3f9a08a942e5d347a3"
+hash = "c53909903d7493442ae70cffe04a8c8da3f23a11c4673e2d6855121083ce5e4b"
 
 [[files]]
 file = "saves/test/region/r.2.-3.mca"
@@ -2318,7 +2397,7 @@ hash = "7185e7d0b5a0b268365b1bac79e4afa131959d1685f25ebcbc0d26356b28c48b"
 
 [[files]]
 file = "saves/test/region/r.2.0.mca"
-hash = "8a70bc29e02192224414c13c0cde91d8a8b2f2a5e4a2c47be8040e74e975fc48"
+hash = "cd1ec2684d04d20793c6ac367280c372c5c2bdcc9446602efef8a01f155cc2a9"
 
 [[files]]
 file = "saves/test/serverconfig/readme.txt"
@@ -2330,11 +2409,11 @@ hash = "51643361c79ecaef25a8de802de24f570ba25d9c2df1d22d94fade11b4f466cc"
 
 [[files]]
 file = "saves/test/stats/71c44dda-d070-48f2-bf6e-e602f782dc09.json"
-hash = "56b75b93dc4662e9e55b54f320ad0d7db34866821ccdf29faf964caf007b27d6"
+hash = "97fa5a704a69f9be3dc8e9509d021ef5c30bd459d3a0ea3dad8dbf49eb5b0a12"
 
 [[files]]
 file = "usercache.json"
-hash = "f8cf8c2c0f78d536635e03c792c219b35834cb57486a0866fb2d0de57b967967"
+hash = "3eb3018f13260695bf5cbe105829e324cc09db87ff6d4b73e0d842b37e0f6970"
 
 [[files]]
 file = "usernamecache.json"
