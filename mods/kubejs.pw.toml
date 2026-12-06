@@ -1,13 +1,13 @@
 name = "KubeJS"
-filename = "kubejs-neoforge-2101.7.2-build.368.jar"
+filename = "kubejs-neoforge-2101.7.2-build.381.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "cd8e1e392d642e4d0f1fbc099d93da105c263d0d"
+hash = "c795402c73988ed0c03ce61767f9606aa1d606d8"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8083208
+file-id = 9396059
 project-id = 238086
