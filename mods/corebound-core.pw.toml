@@ -1,0 +1,8 @@
+name = "corebound-core"
+filename = "corebound-0.0.1.jar"
+side = "both"
+
+[download]
+url = "http://localhost:8000/corebound-0.0.1.jar"
+hash-format = "sha256"
+hash = "9b5684dc57fe076c5d66eccef9cc13c78b09ebc5c077af48c635c1bfca29b2a9"
